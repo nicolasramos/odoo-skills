@@ -1,0 +1,11 @@
+{
+  "name": "odoo-skills",
+  "version": "1.0.0",
+  "description": "Maintained Odoo development skills for AI agents (versions 14-19) following OCA standards. Standalone project with skills.sh installation.",
+  "author": "Nicolas Ramos",
+  "license": "MIT",
+  "main": "SKILL.md",
+  "engines": {
+    "node": ">=18"
+  }
+}
